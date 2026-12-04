@@ -7,3 +7,6 @@ node_modules/
 .cache/
 __pycache__/
 *.pyc
+
+# non-slop render screenshots
+non-slop-shots/

@@ -122,3 +122,10 @@ A rule may be broken when **all three** hold — two of three is drift:
 ## 10. Ethics
 
 Fork the method, not secrets. Example LPN `0217123456` is synthetic. No live passenger data, real bag numbers, or credentials in git. No black-box rankings of cities, carriers, or people. Not an IATA or airline product.
+
+<!-- non-slop:start -->
+## Design quality: Non-Slop
+Before any UI, page, dashboard, deck or visual work, read `.non-slop/AGENTS.md` and follow it.
+`STYLE.md` lists this repo's deliberate choices: it wins over every generic rule, and nothing listed there is stripped.
+Check with `node .non-slop/bin/non-slop.mjs scan .` (and `render <url>` when Playwright is installed). A different agent or person reviews; never self-review.
+<!-- non-slop:end -->

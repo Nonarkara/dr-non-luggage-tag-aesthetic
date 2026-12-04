@@ -44,3 +44,12 @@ It is also not austerity. Roughly a third of a good surface here is ephemera —
 The tag is *dense*. It is complete. It carries a destination, a machine key, a context strip, a human fallback, a receipt, and a material decision — on a face 50mm wide. Removing information to make it feel calm is the opposite of the method.
 
 When in doubt, ask whether a required job would fail without the element. If yes, it stays, however busy the result looks.
+
+<!-- non-slop:start -->
+## Design quality: Non-Slop
+@.non-slop/AGENTS.md
+@STYLE.md
+Before any UI, page, dashboard, deck or visual work, read `.non-slop/AGENTS.md` and follow it.
+`STYLE.md` lists this repo's deliberate choices: it wins over every generic rule, and nothing listed there is stripped.
+Check with `node .non-slop/bin/non-slop.mjs scan .` (and `render <url>` when Playwright is installed). A different agent or person reviews; never self-review.
+<!-- non-slop:end -->

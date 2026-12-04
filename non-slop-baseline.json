@@ -1,0 +1,55 @@
+{
+  "note": "These findings existed when the design law was adopted in this repository. They are a WORK QUEUE, not a clearance and not a naming. A naming has an owner, a reason, an anchor and an expiry; this file has none of those. Every entry stays here until it is fixed, or until STYLE.md names the choice on purpose (owner, reason, anchor, expiry). The gate does not fail on these, and it does fail on anything new. The key is the rule and the file, not the line: a line moves when the file is edited, and a queue that empties itself when the code shifts is not a queue.",
+  "created": "2026-12-04",
+  "tool": "non-slop",
+  "entries": [
+    {
+      "key": "cream-terracotta@components/tag-system.css",
+      "rule": "cream-terracotta",
+      "file": "components/tag-system.css",
+      "severity": "P1"
+    },
+    {
+      "key": "default-font@tools/tag-audit.mjs",
+      "rule": "default-font",
+      "file": "tools/tag-audit.mjs",
+      "severity": "P1"
+    },
+    {
+      "key": "gradient-text@components/tag-system.css",
+      "rule": "gradient-text",
+      "file": "components/tag-system.css",
+      "severity": "P0"
+    },
+    {
+      "key": "lang-th@components/DestinationHero.html",
+      "rule": "lang-th",
+      "file": "components/DestinationHero.html",
+      "severity": "P2"
+    },
+    {
+      "key": "lang-th@components/IdBlock.html",
+      "rule": "lang-th",
+      "file": "components/IdBlock.html",
+      "severity": "P2"
+    },
+    {
+      "key": "lang-th@components/printed.html",
+      "rule": "lang-th",
+      "file": "components/printed.html",
+      "severity": "P2"
+    },
+    {
+      "key": "lang-th@components/StubBackup.html",
+      "rule": "lang-th",
+      "file": "components/StubBackup.html",
+      "severity": "P2"
+    },
+    {
+      "key": "lang-th@components/TagCard.html",
+      "rule": "lang-th",
+      "file": "components/TagCard.html",
+      "severity": "P2"
+    }
+  ]
+}
