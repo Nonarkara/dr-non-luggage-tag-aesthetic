@@ -4,52 +4,60 @@
   "tool": "non-slop",
   "entries": [
     {
-      "key": "cream-terracotta@components/tag-system.css",
+      "key": "cream-terracotta",
       "rule": "cream-terracotta",
       "file": "components/tag-system.css",
-      "severity": "P1"
+      "severity": "P1",
+      "scope": "project"
     },
     {
       "key": "default-font@tools/tag-audit.mjs",
       "rule": "default-font",
       "file": "tools/tag-audit.mjs",
-      "severity": "P1"
+      "severity": "P1",
+      "scope": "file"
     },
     {
       "key": "gradient-text@components/tag-system.css",
       "rule": "gradient-text",
       "file": "components/tag-system.css",
-      "severity": "P0"
+      "severity": "P0",
+      "scope": "file"
     },
     {
       "key": "lang-th@components/DestinationHero.html",
       "rule": "lang-th",
       "file": "components/DestinationHero.html",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "lang-th@components/IdBlock.html",
       "rule": "lang-th",
       "file": "components/IdBlock.html",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "lang-th@components/printed.html",
       "rule": "lang-th",
       "file": "components/printed.html",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "lang-th@components/StubBackup.html",
       "rule": "lang-th",
       "file": "components/StubBackup.html",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "lang-th@components/TagCard.html",
       "rule": "lang-th",
       "file": "components/TagCard.html",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     }
   ]
 }
