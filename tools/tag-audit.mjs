@@ -19,7 +19,24 @@ import { readdir, readFile, stat } from 'node:fs/promises';
 import { join, relative, resolve, sep } from 'node:path';
 
 const SCAN_EXT = ['.html', '.css', '.js', '.mjs', '.jsx', '.ts', '.tsx', '.svelte', '.vue'];
-const SKIP = [/node_modules/, /\.git/, /dist/, /build/, /package-lock\.json$/, /tools\/tag-audit\.mjs$/];
+// `.non-slop/` is the vendored instrument, not a tag surface. Its colour
+// catalogs list the indigo hexes they detect, and its spatial fixtures contain
+// the defects they prove (off-scale gaps, rounded corners, pure black). Scoring
+// those strings as luggage-tag UI is what turned the PO gate red the moment the
+// design law was adopted. The instrument's own scanner skips this folder, and
+// quietenVendor excludes it from eslint, oxlint, and tsc, for the same reason:
+// a gate that fails on vendored code is a gate that gets switched off.
+// Product files stay on every rule, at the same severity. The folder is a path
+// segment, so a refresh of the vendor cannot reopen the gate by adding a file.
+const SKIP = [
+  /node_modules/,
+  /\.git/,
+  /dist/,
+  /build/,
+  /package-lock\.json$/,
+  /tools\/tag-audit\.mjs$/,
+  /(?:^|[\\/])\.non-slop(?:[\\/]|$)/,
+];
 
 /** Each rule: {re, msg, severity, note?}. `error` blocks ship; `warn` asks a human. */
 const RULES = {
